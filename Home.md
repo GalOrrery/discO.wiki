@@ -13,6 +13,13 @@
 - non-axisymmetric features: bars, spirals, perturbations
 
 
+Perturb simulations. Run the expansion. see how they differ. Use the best-fit expansion for "adjoining" potentials
+
+
+Run on a bar, on a disk. How are they when separated, when together? Can we "integrate" out pieces of a potential. Can we understand the "cross"-terms in a a relaxed potential between components. And how they contribute to the reconstruction error.
+
+How do the errors evolve between similar sets of parameters. Can the likelihood around one set, be applied to a neighboring set of points?
+
 
 ## Stretch Goals
 
