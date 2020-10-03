@@ -1,3 +1,3 @@
 Meetings:
 
-- [[Meeting Oct 2, 2020|meetings/2020-10-02]]
+- [[Meeting Oct 2, 2020|2020-10-02]]
