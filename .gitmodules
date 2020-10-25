@@ -1,0 +1,3 @@
+[submodule "tex"]
+	path = tex
+	url = https://nstarman@github.com/nstarman/discO-Notes.git
