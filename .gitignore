@@ -10,15 +10,6 @@ scratch/
 # _old
 **/_old
 
-# scripts
-scripts/**/output
-
-# Environments subfolders
-envs/*/**
-
-# wiki
-wiki/*
-
 ###############################################################################
 # Default
 
